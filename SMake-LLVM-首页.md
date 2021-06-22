@@ -1,3 +1,10 @@
+- [SMake LLVM 工作流程](#smake-llvm-----)
+- [功能](#--)
+- [安装依赖](#----)
+- [设置](#--)
+- [获取 Windows SDK](#---windows-sdk)
+- [获取 Linux SDK](#---linux-sdk)
+
 ## SMake LLVM 工作流程
 1. 根据配置生成 `Ninja` 的 `build` 文件。
 2. 使用 `Ninja` 编译目标。
