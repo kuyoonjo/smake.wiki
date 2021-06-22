@@ -1,6 +1,6 @@
 - [SMake LLVM 工作流程](#smake-llvm-----)
-- [功能](#--)
-- [安装依赖](#----)
+- [功能](#功能)
+- [安装依赖](#安装依赖)
 - [设置](#--)
 - [获取 Windows SDK](#---windows-sdk)
 - [获取 Linux SDK](#---linux-sdk)
