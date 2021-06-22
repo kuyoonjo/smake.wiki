@@ -4,12 +4,12 @@
 
 ## 功能
 
-- [x] macOS 下编译 macOS 可执行文件，静态库，动态库，Nodejs C++ 插件
-- [x] macOS 下编译 Linux 可执行文件，静态库，动态库，Nodejs C++ 插件
-- [x] macOS 下编译 Windows 可执行文件，静态库，动态库，Nodejs C++ 插件
-- [ ] Windows 下编译 macOS 可执行文件，静态库，动态库，Nodejs C++ 插件
-- [x] Windows 下编译 Linux 可执行文件，静态库，动态库，Nodejs C++ 插件
-- [x] Windows 下编译 Windows 可执行文件，静态库，动态库，Nodejs C++ 插件
+- [x] macOS 下编译 C/C++ 至 macOS 可执行文件，静态库，动态库，Nodejs C++ 插件
+- [x] macOS 下编译 C/C++ 至 Linux 可执行文件，静态库，动态库，Nodejs C++ 插件
+- [x] macOS 下编译 C/C++ 至 Windows 可执行文件，静态库，动态库，Nodejs C++ 插件
+- [ ] Windows 下编译 C/C++ 至 macOS 可执行文件，静态库，动态库，Nodejs C++ 插件
+- [x] Windows 下编译 C/C++ 至 Linux 可执行文件，静态库，动态库，Nodejs C++ 插件
+- [x] Windows 下编译 C/C++ 至 Windows 可执行文件，静态库，动态库，Nodejs C++ 插件
 
 ## 安装依赖
 - [LLVM >= 11](https://github.com/llvm/llvm-project/releases)
