@@ -3,7 +3,7 @@
 - [编译 Windows 可执行文件](#编译-windows-可执行文件)
 - [编译 macOS 可执行文件](#编译-macos-可执行文件)
 - [编译库](#编译库)
-- [编译 Nodejs C++ 插件](#编译-nodejs-c++-插件)
+- [编译 Nodejs 插件](#编译-nodejs-插件)
 
 ## 准备工作
 - 在项目目录下创建 `package.json` 文件。
@@ -77,7 +77,7 @@ class linux_static extends LLVM_Linux {
 ```
 - `type`: binary（可执行文件，默认），static（静态库），shared（动态库）
 
-## 编译 Nodejs C++ 插件
+## 编译 Nodejs 插件
 
 ```
 class win32_x64 extends NODE_ADDON_Win32 {
