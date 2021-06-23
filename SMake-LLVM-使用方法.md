@@ -79,7 +79,7 @@ class linux_static extends LLVM_Linux {
 
 ## 编译 Nodejs 插件
 
-```
+```js
 class win32_x64 extends NODE_ADDON_Win32 {
   includedirs = [
     ...super.includedirs,
